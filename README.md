@@ -19,7 +19,7 @@ docker run \
   --env GITHUB_PASSWORD \
   --env GITEA_USER \
   --env GITEA_PASSWORD \
-  ghcr.io/ovsds/git-syncer:0.1.0
+  ghcr.io/ovsds/git-syncer:0.2.1
 ```
 
 with `examples/settings.yaml`:
